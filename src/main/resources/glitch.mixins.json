@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "com.udpsendtofailed.glitch.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ItemModelManagerMixin",
+		"SoundSystemMixin",
+		"AbstractSoundInstanceAccessor",
+		"InGameHudMixin",
+		"PlayerInventoryAccessor",
+		"ItemStackMixin",
+		"ClientPlayerInteractionManagerMixin",
+		"ChatHudMixin",
+		"GameRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
